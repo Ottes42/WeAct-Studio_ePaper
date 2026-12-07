@@ -1,3 +1,8 @@
+> **Archiviert / archived.** ESPHome bringt die WeAct-Displays inzwischen selbst mit:
+> [`epaper_spi`](https://esphome.io/components/display/epaper_spi/) mit `model: WEACT-2.9IN-3C`
+> (auch `WEACT-2.13IN-3C`, `WEACT-4.2IN-3C`). Diese Komponente baut mit aktuellem ESPHome nicht mehr.
+> ESPHome now supports these displays natively via `epaper_spi`; this component no longer builds.
+
 # WeAct Studio ePaper Component for ESPHome
 
 ESPHome external component for WeAct Studio ePaper screens, including support for select Waveshare ePaper displays.
